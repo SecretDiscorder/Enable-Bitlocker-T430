@@ -1,9 +1,5 @@
 # Enable-Bitlocker-T430
 
-Tenang mas — **itu NORMAL di ThinkPad T430**, dan **bukan error Windows 11**.
-Pesan **“This device can’t be encrypted”** ada **alasan teknis yang jelas**.
-
-Aku jelaskan **KENAPA**, lalu **SOLUSI YANG BISA KAMU PILIH**.
 
 ---
 

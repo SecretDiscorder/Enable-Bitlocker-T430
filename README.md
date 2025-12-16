@@ -147,9 +147,4 @@ Kalau **laptop kerja / data sensitif**:
 
 ---
 
-Kalau mau, bilang:
-1️⃣ Mau **step-by-step BitLocker tanpa TPM**
-2️⃣ Mau **setup VeraCrypt paling aman**
-3️⃣ Mau **cek TPM & BIOS T430 kamu dulu**
 
-Aku bantu sampai beres 👍
